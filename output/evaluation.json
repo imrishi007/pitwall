@@ -1,0 +1,79 @@
+{
+  "session": "2024-bahrain-9472",
+  "source_sha256": "f2b5c9a238cb94144161bafc99e00d52d18a321ac81cfe9e3132704ed35f3e45",
+  "model": "Within-stint pace-age slopes + ridge driver/compound offsets",
+  "baseline": "Driver/compound median pace with the same assumed fuel correction",
+  "fuel_effect_s_per_lap": -0.04,
+  "forecast_laps": 3,
+  "model_mae_s": 0.519,
+  "baseline_mae_s": 0.6388,
+  "relative_mae_change_pct": 18.76,
+  "test_laps": 309,
+  "drivers": 20,
+  "folds": [
+    {
+      "reference_driver": "VER",
+      "cutoff_lap": 15,
+      "cutoff_time_s": 1677.4800000190735,
+      "training_laps": 211,
+      "test_laps": 13
+    },
+    {
+      "reference_driver": "VER",
+      "cutoff_lap": 20,
+      "cutoff_time_s": 2182.8180000782013,
+      "training_laps": 303,
+      "test_laps": 54
+    },
+    {
+      "reference_driver": "VER",
+      "cutoff_lap": 25,
+      "cutoff_time_s": 2659.257999897003,
+      "training_laps": 399,
+      "test_laps": 59
+    },
+    {
+      "reference_driver": "VER",
+      "cutoff_lap": 30,
+      "cutoff_time_s": 3137.12099981308,
+      "training_laps": 494,
+      "test_laps": 43
+    },
+    {
+      "reference_driver": "VER",
+      "cutoff_lap": 35,
+      "cutoff_time_s": 3616.926999807358,
+      "training_laps": 573,
+      "test_laps": 33
+    },
+    {
+      "reference_driver": "VER",
+      "cutoff_lap": 40,
+      "cutoff_time_s": 4117.930999994278,
+      "training_laps": 661,
+      "test_laps": 53
+    },
+    {
+      "reference_driver": "VER",
+      "cutoff_lap": 45,
+      "cutoff_time_s": 4590.65499997139,
+      "training_laps": 750,
+      "test_laps": 54
+    }
+  ],
+  "skipped": {
+    "pit_flag_or_timing_quality": 19,
+    "stint_changed": 23,
+    "insufficient_baseline_history": 33,
+    "unsupported_driver_state": 12
+  },
+  "protocol": "Expanding chronological prefixes; both models scored on identical, nonduplicated future laps. No shuffled split.",
+  "scope": "Conditional next-three-lap pace on supported, uninterrupted, same-stint green-flag laps. Actual future timing supplies labels only. No counterfactual strategy ground truth.",
+  "limitations": [
+    "One race is not evidence of multi-circuit generalization.",
+    "Same-session evaluation is not a held-out season or circuit test.",
+    "Finalized quality/deletion fields can contain retrospective corrections.",
+    "Valid-target selection excludes pit/flag/stint changes; this is not all-lap race forecasting.",
+    "The observed counterfactual race outcome cannot be scored."
+  ]
+}

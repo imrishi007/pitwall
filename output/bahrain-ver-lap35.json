@@ -1,0 +1,543 @@
+{
+  "request": {
+    "session": "2024-bahrain-9472",
+    "driver": "VER",
+    "after_lap": 35,
+    "target_compound": "SOFT",
+    "wait_laps": 3,
+    "horizon": 12,
+    "pit_loss_s": 22.0,
+    "warmup_s": 0.8,
+    "fuel_effect": -0.04
+  },
+  "event": "Bahrain Grand Prix",
+  "state": {
+    "compound": "HARD",
+    "tyre_age": 18.0,
+    "cutoff_time_s": 3616.926999807358
+  },
+  "pit_now": {
+    "total_s": 1167.9438,
+    "laps": [
+      {
+        "lap": 36,
+        "compound": "SOFT",
+        "tyre_age": 1,
+        "pace_s": 95.3788,
+        "pit_loss_s": 22.0,
+        "warmup_s": 0.8,
+        "elapsed_s": 118.1788,
+        "cumulative_s": 118.1788
+      },
+      {
+        "lap": 37,
+        "compound": "SOFT",
+        "tyre_age": 2,
+        "pace_s": 95.3818,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.4,
+        "elapsed_s": 95.7818,
+        "cumulative_s": 213.9606
+      },
+      {
+        "lap": 38,
+        "compound": "SOFT",
+        "tyre_age": 3,
+        "pace_s": 95.3848,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.3848,
+        "cumulative_s": 309.3455
+      },
+      {
+        "lap": 39,
+        "compound": "SOFT",
+        "tyre_age": 4,
+        "pace_s": 95.3878,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.3878,
+        "cumulative_s": 404.7333
+      },
+      {
+        "lap": 40,
+        "compound": "SOFT",
+        "tyre_age": 5,
+        "pace_s": 95.3908,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.3908,
+        "cumulative_s": 500.1241
+      },
+      {
+        "lap": 41,
+        "compound": "SOFT",
+        "tyre_age": 6,
+        "pace_s": 95.3938,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.3938,
+        "cumulative_s": 595.5179
+      },
+      {
+        "lap": 42,
+        "compound": "SOFT",
+        "tyre_age": 7,
+        "pace_s": 95.3968,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.3968,
+        "cumulative_s": 690.9147
+      },
+      {
+        "lap": 43,
+        "compound": "SOFT",
+        "tyre_age": 8,
+        "pace_s": 95.3998,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.3998,
+        "cumulative_s": 786.3146
+      },
+      {
+        "lap": 44,
+        "compound": "SOFT",
+        "tyre_age": 9,
+        "pace_s": 95.4028,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.4028,
+        "cumulative_s": 881.7174
+      },
+      {
+        "lap": 45,
+        "compound": "SOFT",
+        "tyre_age": 10,
+        "pace_s": 95.4058,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.4058,
+        "cumulative_s": 977.1232
+      },
+      {
+        "lap": 46,
+        "compound": "SOFT",
+        "tyre_age": 11,
+        "pace_s": 95.4088,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.4088,
+        "cumulative_s": 1072.532
+      },
+      {
+        "lap": 47,
+        "compound": "SOFT",
+        "tyre_age": 12,
+        "pace_s": 95.4118,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.4118,
+        "cumulative_s": 1167.9438
+      }
+    ]
+  },
+  "stay_out": {
+    "total_s": 1168.8991,
+    "laps": [
+      {
+        "lap": 36,
+        "compound": "HARD",
+        "tyre_age": 19.0,
+        "pace_s": 96.0363,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0,
+        "elapsed_s": 96.0363,
+        "cumulative_s": 96.0363
+      },
+      {
+        "lap": 37,
+        "compound": "HARD",
+        "tyre_age": 20.0,
+        "pace_s": 96.0873,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0,
+        "elapsed_s": 96.0873,
+        "cumulative_s": 192.1235
+      },
+      {
+        "lap": 38,
+        "compound": "HARD",
+        "tyre_age": 21.0,
+        "pace_s": 96.1383,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0,
+        "elapsed_s": 96.1383,
+        "cumulative_s": 288.2618
+      },
+      {
+        "lap": 39,
+        "compound": "SOFT",
+        "tyre_age": 1,
+        "pace_s": 95.2588,
+        "pit_loss_s": 22.0,
+        "warmup_s": 0.8,
+        "elapsed_s": 118.0588,
+        "cumulative_s": 406.3206
+      },
+      {
+        "lap": 40,
+        "compound": "SOFT",
+        "tyre_age": 2,
+        "pace_s": 95.2618,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.4,
+        "elapsed_s": 95.6618,
+        "cumulative_s": 501.9824
+      },
+      {
+        "lap": 41,
+        "compound": "SOFT",
+        "tyre_age": 3,
+        "pace_s": 95.2648,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.2648,
+        "cumulative_s": 597.2472
+      },
+      {
+        "lap": 42,
+        "compound": "SOFT",
+        "tyre_age": 4,
+        "pace_s": 95.2678,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.2678,
+        "cumulative_s": 692.515
+      },
+      {
+        "lap": 43,
+        "compound": "SOFT",
+        "tyre_age": 5,
+        "pace_s": 95.2708,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.2708,
+        "cumulative_s": 787.7859
+      },
+      {
+        "lap": 44,
+        "compound": "SOFT",
+        "tyre_age": 6,
+        "pace_s": 95.2738,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.2738,
+        "cumulative_s": 883.0597
+      },
+      {
+        "lap": 45,
+        "compound": "SOFT",
+        "tyre_age": 7,
+        "pace_s": 95.2768,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.2768,
+        "cumulative_s": 978.3365
+      },
+      {
+        "lap": 46,
+        "compound": "SOFT",
+        "tyre_age": 8,
+        "pace_s": 95.2798,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.2798,
+        "cumulative_s": 1073.6163
+      },
+      {
+        "lap": 47,
+        "compound": "SOFT",
+        "tyre_age": 9,
+        "pace_s": 95.2828,
+        "pit_loss_s": 0.0,
+        "warmup_s": 0.0,
+        "elapsed_s": 95.2828,
+        "cumulative_s": 1168.8991
+      }
+    ]
+  },
+  "delta_s": 0.9553,
+  "preferred": "pit_now",
+  "sensitivity": {
+    "min_delta_s": -2.4842,
+    "max_delta_s": 4.3948,
+    "scenarios": 9,
+    "label": "Scenario range, not a confidence interval",
+    "old_compound_pace_age_multipliers": [
+      0.5,
+      1.0,
+      1.5
+    ],
+    "new_compound_pace_age_multipliers": [
+      0.5,
+      1.0,
+      1.5
+    ]
+  },
+  "evidence": {
+    "observed_laps": 677,
+    "training_laps": 573,
+    "excluded_laps": 104,
+    "quality_excluded_laps": 104,
+    "unsupported_compound_laps": 0,
+    "max_training_time_s": 3616.926999807358,
+    "snapshot_sha256": "ffb94d6a0590a3172d2397a6c86696944a008f75de287a337be32ad6326a4916",
+    "source_sha256": "f2b5c9a238cb94144161bafc99e00d52d18a321ac81cfe9e3132704ed35f3e45",
+    "compounds": {
+      "HARD": {
+        "laps": 395,
+        "adjacent_pairs": 363,
+        "min_age": 2.0,
+        "max_age": 22.0,
+        "pace_age_effect_s_per_lap": 0.09100000000000194,
+        "raw_pace_age_effect": 0.09100000000000194,
+        "clipped": false
+      },
+      "SOFT": {
+        "laps": 178,
+        "adjacent_pairs": 147,
+        "min_age": 2.0,
+        "max_age": 19.0,
+        "pace_age_effect_s_per_lap": 0.043000000000000115,
+        "raw_pace_age_effect": 0.043000000000000115,
+        "clipped": false
+      }
+    },
+    "training_mae_s": 0.2786,
+    "training_mae_note": "In-sample fit diagnostic; use Evaluation for held-out error."
+  },
+  "actual_laps": [
+    {
+      "lap": 1,
+      "lap_time_s": 97.759,
+      "compound": "SOFT",
+      "clean": false
+    },
+    {
+      "lap": 2,
+      "lap_time_s": 96.296,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 3,
+      "lap_time_s": 96.753,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 4,
+      "lap_time_s": 96.647,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 5,
+      "lap_time_s": 97.173,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 6,
+      "lap_time_s": 97.092,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 7,
+      "lap_time_s": 97.038,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 8,
+      "lap_time_s": 97.024,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 9,
+      "lap_time_s": 97.229,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 10,
+      "lap_time_s": 96.96,
+      "compound": "SOFT",
+      "clean": false
+    },
+    {
+      "lap": 11,
+      "lap_time_s": 97.085,
+      "compound": "SOFT",
+      "clean": false
+    },
+    {
+      "lap": 12,
+      "lap_time_s": 97.045,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 13,
+      "lap_time_s": 97.03,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 14,
+      "lap_time_s": 97.028,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 15,
+      "lap_time_s": 97.011,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 16,
+      "lap_time_s": 97.168,
+      "compound": "SOFT",
+      "clean": true
+    },
+    {
+      "lap": 17,
+      "lap_time_s": 99.896,
+      "compound": "SOFT",
+      "clean": false
+    },
+    {
+      "lap": 18,
+      "lap_time_s": 117.854,
+      "compound": "HARD",
+      "clean": false
+    },
+    {
+      "lap": 19,
+      "lap_time_s": 95.283,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 20,
+      "lap_time_s": 95.16,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 21,
+      "lap_time_s": 95.316,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 22,
+      "lap_time_s": 95.204,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 23,
+      "lap_time_s": 95.216,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 24,
+      "lap_time_s": 95.289,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 25,
+      "lap_time_s": 95.342,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 26,
+      "lap_time_s": 95.223,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 27,
+      "lap_time_s": 95.581,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 28,
+      "lap_time_s": 95.477,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 29,
+      "lap_time_s": 95.793,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 30,
+      "lap_time_s": 95.771,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 31,
+      "lap_time_s": 95.679,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 32,
+      "lap_time_s": 95.886,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 33,
+      "lap_time_s": 95.863,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 34,
+      "lap_time_s": 96.133,
+      "compound": "HARD",
+      "clean": true
+    },
+    {
+      "lap": 35,
+      "lap_time_s": 96.018,
+      "compound": "HARD",
+      "clean": true
+    }
+  ],
+  "warnings": [
+    "The preferred option changes across sensitivity scenarios."
+  ],
+  "assumptions": [
+    "Two single-stop scenarios over the same finite horizon; not a whole-race optimum.",
+    "Fresh target tyres are available. No tyre inventory or race-wide compound compliance is modelled.",
+    "Green-flag running and freely available track; traffic, overtaking, weather changes and future interruptions are not simulated.",
+    "Fuel pace effect, pit loss and new-tyre warm-up are user assumptions; fuel mass is not observed.",
+    "Both scenarios pay the same single pit loss and warm-up cost. These cancel in the final equal-horizon gap, while affecting the intermediate path.",
+    "Historical finalized quality fields are used; this is not a reconstruction of the original live feed.",
+    "The sensitivity range varies old/new compound pace-age slopes independently; it is not calibrated uncertainty or proof of an alternate race outcome."
+  ]
+}
